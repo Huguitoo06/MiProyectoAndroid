@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Shopping List</string>
+    <string name="titulo">Shopping List</string>
+    <string name="nombre">Product name</string>
+    <string name="cantidad">Quantity</string>
+    <string name="agregar">Add product</string>
+    <string name="eliminar">Delete</string>
+    <string name="rellenar">Fill in all fields</string>
+    <string name="anadido">Product added</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Lista de la compra</string>
+    <string name="titulo">Lista de la compra</string>
+    <string name="nombre">Nombre del artículo</string>
+    <string name="cantidad">Cantidad</string>
+    <string name="agregar">Añadir artículo</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="rellenar">Rellena todos los campos</string>
+    <string name="anadido">Artículo añadido</string>
+</resources>
